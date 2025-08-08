@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: hsl(235, 18%, 26%);
+
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  font-family: Roboto;
+}
+
+.container {
+  background-color: hsl(0, 0%, 100%);
+
+  max-width: 1000px;
+  margin: auto;
+  font-size: 16px;
+  font-weight: 400;
+
+  padding: 25px;
+  border-radius: 25px;
+}
+
+.upper-content {
+  display: flex;
+}
+
+.right-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding-right: 80px;
+  padding-left: 30px;
+}
+
+h1 {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.right-content > p {
+  margin-bottom: 30px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+
+  margin-bottom: 50px;
+}
+
+.list div {
+  display: flex;
+  align-items: center;
+}
+
+.list > div > img {
+  margin-right: 10px;
+}
+
+.email-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.email-form label {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.email-label {
+  display: flex;
+  justify-content: space-between;
+}
+
+.email-form input {
+  padding: 15px 20px;
+  border-radius: 7px;
+  border: 1px solid hsl(0, 0%, 58%);
+}
+
+.email-form input:hover {
+  cursor: pointer;
+}
+
+.email-form input:focus {
+  border-color: black;
+}
+
+.valid-required {
+  display: none;
+}
+
+.show-required .valid-required {
+  display: block;
+  color: red;
+}
+
+.show-required input {
+  background-color: hsla(4, 100%, 67%, 0.2);
+  border-color: red;
+  color: red;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 17px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 10px;
+  border: none;
+  background-color: hsl(234, 29%, 20%);
+  color: white;
+}
+
+.btn-submit:hover {
+  background-color: hsl(4, 100%, 67%);
+  cursor: pointer;
+}
+
+.success-container {
+  background-color: white;
+  max-width: 500px;
+  border-radius: 40px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 50px;
+  gap: 10px;
+}
+
+.success-container img {
+  width: 65px;
+}
+
+.success-container h1 {
+  line-height: 60px;
+  font-size: 50px;
+}
+
+.success-container button {
+  width: 100%;
+  padding: 17px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 10px;
+  border: none;
+  background-color: hsl(234, 29%, 20%);
+  color: white;
+}
+
+.hidden {
+  display: none;
+}
+
+.success-container button:hover {
+  background-color: hsl(4, 100%, 67%);
+}
+
+.input-email {
+  font-weight: 700;
+}
+
+@media (max-width: 375px) {
+  .container {
+    flex-direction: column-reverse;
+    padding: 0 0 20px;
+    border-radius: 0;
+  }
+
+  h1 {
+    font-size: 45px;
+  }
+
+  .right-content {
+    padding: 0 40px;
+  }
+
+  .success-container {
+    border-radius: 0;
+  }
+
+  .success-container p {
+    margin-bottom: 200px;
+  }
+}

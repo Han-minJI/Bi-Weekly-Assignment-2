@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>
+      Frontend Mentor | Newsletter sign-up form with success message
+    </title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Sign-up form start -->
+
+    <div class="container">
+      <div class="upper-content">
+        <div class="right-content">
+          <h1>Stay updated!</h1>
+          <p>Join 60,000+ product managers receiving monthly updates on:</p>
+          <div class="list">
+            <div>
+              <img src="assets/images/icon-list.svg" />
+              <span>Product discovery and building what matters</span>
+            </div>
+            <div>
+              <img src="assets/images/icon-list.svg" />
+              <span>Measuring to ensure updates are a success</span>
+            </div>
+            <div>
+              <img src="assets/images/icon-list.svg" />
+              <span>And much more!</span>
+            </div>
+          </div>
+          <form>
+            <div class="email-form">
+              <label for="email" class="email-label"
+                >Email address
+                <span class="valid-required">Valid email required</span></label
+              >
+              <input
+                type="text"
+                name="email"
+                id="email"
+                pattern="^[a-zA-Z0-9_.+]+@company\.com$"
+                placeholder="email@company.com"
+                required
+              />
+            </div>
+            <div>
+              <button type="submit" class="btn-submit">
+                Subscribe to monthly Newsletter
+              </button>
+            </div>
+          </form>
+        </div>
+        <div>
+          <picture>
+            <source
+              media="(max-width: 375px)"
+              srcset="assets/images/illustration-sign-up-mobile.svg"
+            />
+            <img src="assets/images/illustration-sign-up-desktop.svg" />
+          </picture>
+        </div>
+      </div>
+
+      <div class="success-container hidden">
+        <img src="assets/images/icon-list.svg" alt="" />
+        <h1>Thanks for subscribing!</h1>
+        <p>
+          A confirmation email has been sent to
+          <span class="input-email">ash@lorecompany.com.</span> Please open it
+          and click the button inside to confirm your subscription
+        </p>
+        <div>
+          <button class="btn-return">Dismiss message</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sign-up form end -->
+
+    <!-- Success message start -->
+
+    <!-- Success message end -->
+
+    <script src="index.js"></script>
+  </body>
+</html>
